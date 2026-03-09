@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Arquitectura ANSI-SPARC">
+    <mxGraphModel dx="900" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Nivel Externo -->
+        <mxCell id="ext1" value="Vista Estudiante&#xa;Consultar materias&#xa;Ver calificaciones&#xa;Pagos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="80" y="60" width="160" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ext2" value="Vista Profesor&#xa;Gestionar cursos&#xa;Registrar calificaciones" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="160" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ext3" value="Vista Administrador&#xa;Gestión académica&#xa;Gestión financiera&#xa;Reportes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="520" y="60" width="160" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- Nivel Conceptual -->
+        <mxCell id="concept" value="Nivel Conceptual&#xa;Entidades Principales&#xa;&#xa;Estudiante&#xa;Profesor&#xa;Curso&#xa;Inscripción&#xa;Pago" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="260" y="240" width="260" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Nivel Interno -->
+        <mxCell id="interno" value="Nivel Interno&#xa;Servidor de Base de Datos&#xa;PostgreSQL / MySQL&#xa;&#xa;Almacenamiento SSD&#xa;RAID / Backups&#xa;Índices y Optimización" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" vertex="1" parent="1">
+          <mxGeometry x="260" y="460" width="260" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Conexiones -->
+        <mxCell id="edge1" style="endArrow=block;" edge="1" parent="1" source="ext1" target="concept">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge2" style="endArrow=block;" edge="1" parent="1" source="ext2" target="concept">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge3" style="endArrow=block;" edge="1" parent="1" source="ext3" target="concept">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge4" style="endArrow=block;" edge="1" parent="1" source="concept" target="interno">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
